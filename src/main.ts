@@ -618,7 +618,7 @@ export default class CustomSortPlugin extends Plugin {
 
 	private getParentPath(path: string): string {
 		const idx = path.lastIndexOf('/');
-		return idx === -1 ? '' : path.substring(0, idx);
+		return idx === -1 ? this.app.vault.getRoot().path : path.substring(0, idx);
 	}
 
 	private getBaseName(path: string): string {

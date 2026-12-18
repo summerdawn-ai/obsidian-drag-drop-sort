@@ -58,7 +58,7 @@ The plugin stores one simple object in `.obsidian/plugins/drag-drop-sort/data.js
 }
 ```
 
-Only folders you've actually reordered appear in this file. The order array contains item *names* (not full paths), and files and folders are freely mixed together.
+Only folders you've actually reordered appear in this file. The vault root uses the key `"/"`. The order array contains item *names* (not full paths), and files and folders are freely mixed together.
 
 ## Versioning and Releases
 
